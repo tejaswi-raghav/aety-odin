@@ -111,3 +111,12 @@ Odin is a fictional AI character created by ÆTY ONE. Public profiles, campaign 
 Changes that affect Odin's face, body, voice, signature objects, origin, or disclosure require an identity review. Use the pull request template and include side-by-side references for visual changes.
 
 © 2026 ÆTY ONE. All character and campaign rights reserved.
+
+## The site
+
+- `index.html`: Odin's profile as the face of Drop 001 (scroll film, field notes, reels, kit, written Q&A).
+- `story.html`: the dossier.
+- `scripts/media.sh`: rebuilds everything in `assets/web` and `assets/reels` from the approved campaign media. Nothing is generated.
+- `docs/DROP-001-PLAYBOOK.md`: voice, profile and a two-week posting plan.
+
+Static files, no build step. Serve the folder (`python3 -m http.server`) and open it; `vercel.json` handles clean URLs in production. A push to `main` can deploy to the live site.

@@ -1,77 +1,132 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#07090b" />
-    <meta name="description" content="ÆTY ONE presents Odin — global explorer, artifact hunter, and the man between timelines." />
-    <title>ODIN — An ÆTY ONE Story</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307090b'/%3E%3Cpath d='M16 48 31 14l17 34h-7l-4-9H25l-3 9zm12-16h6l-3-8z' fill='%2375baff'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="/styles.css" />
-    <script src="/script.js" defer></script>
-  </head>
-  <body class="landing-page">
-    <header class="site-header">
-      <a class="wordmark" href="#chase" aria-label="ÆTY ONE home">ÆTY ONE®</a>
-      <span>ODIN / FIELD LOG 001</span>
-      <span>FICTIONAL AI CHARACTER</span>
-    </header>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#191b19" />
+  <meta name="description" content="Odin, the face of ÆTY ONE Drop 001. A fictional AI character: artifact hunter, poor sleeper, well dressed." />
+  <meta property="og:title" content="Odin, the face of ÆTY ONE Drop 001" />
+  <meta property="og:description" content="A fictional AI character. Field notes, films and what he wears." />
+  <meta property="og:image" content="/assets/web/port.webp" />
+  <title>Odin · the face of ÆTY ONE Drop 001</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23191b19'/%3E%3Cpath d='M16 48 31 14l17 34h-7l-4-9H25l-3 9zm12-16h6l-3-8z' fill='%23e8e4db'/%3E%3C/svg%3E" />
+  <link rel="preload" href="/assets/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/">ÆTY ONE</a>
+    <nav aria-label="Main"><a href="#run">Film</a><a href="#notes">Notes</a><a href="#kit">Kit</a><a href="#drop">Drop 001</a><a href="/story.html">Dossier</a></nav>
+  </header>
 
-    <main>
-      <section id="chase" class="scroll-cinema" aria-label="The Namibia Run — a scroll-controlled Odin field film">
-        <div class="scroll-cinema-sticky" data-phase="0">
-          <video class="scroll-film" muted playsinline preload="auto" aria-hidden="true">
-            <source src="/assets/odin-africa-chase-v2.mp4" type="video/mp4" />
-          </video>
-          <div class="cinema-shade"></div>
-          <div class="cinema-grid" aria-hidden="true"></div>
+  <main id="main">
+    <section class="hero">
+      <img class="hero-img" src="/assets/web/terminal.webp" width="1122" height="1402" alt="Odin, long dark hair and beard, walking through a cargo terminal in a long weathered coat, carrying a metal case" fetchpriority="high" />
+      <div class="hero-copy">
+        <h1>ODIN</h1>
+        <p class="voice">“I find things people put a lot of effort into losing.”</p>
+        <p class="role">The face of ÆTY ONE, Drop 001.</p>
+        <p class="ai">Odin is a fictional AI character. He is not a real person.</p>
+        <p class="acts"><a class="btn solid" href="#run">Watch him leave Namibia</a><a class="btn" href="#notes">Read his field notes</a></p>
+      </div>
+      <dl class="stamp" aria-label="Character file">
+        <div><dt>Age</dt><dd>27</dd></div><div><dt>From</dt><dd>Athens</dd></div><div><dt>Trade</dt><dd>Artifact recovery</dd></div><div><dt>Sleeps</dt><dd>On transport</dd></div>
+      </dl>
+    </section>
 
-          <div class="mission-top">
-            <span>ÆTY ONE / CHARACTER 001</span>
-            <span class="signal"><i></i> FIELD SIGNAL LIVE</span>
-          </div>
-
-          <aside class="route-data" aria-label="Mission coordinates">
-            <span>NAMIB / 2027</span>
-            <span>23°25′S</span>
-            <span>15°18′E</span>
-            <span>ELEV. 612M</span>
-          </aside>
-
-          <div class="scroll-moment moment-0">
-            <p>ÆTY ONE PRESENTS</p>
-            <h1>ODIN.</h1>
-            <span>GLOBAL EXPLORER / ARTIFACT RECOVERY</span>
-          </div>
-
-          <div class="scroll-moment moment-1">
-            <p>FIELD LOG 001 / NAMIBIA</p>
-            <h2>THE RECOVERY<br />WAS COMPROMISED.</h2>
-            <span>OBJECT: CLASSIFIED &nbsp;·&nbsp; EXTRACTION: CANCELLED</span>
-          </div>
-
-          <div class="scroll-moment moment-2">
-            <p>PURSUIT VECTOR / SOUTHWEST</p>
-            <h2>TWO VEHICLES.<br />NO LOCAL SUPPORT.</h2>
-            <span>ODIN KEPT THE OBJECT.</span>
-          </div>
-
-          <div class="scroll-moment moment-3">
-            <p>SUBJECT STATUS / MOVING</p>
-            <h2>HE FINDS WHAT<br />OTHERS CAN'T.</h2>
-            <span>ARCHAEOLOGIST &nbsp;·&nbsp; FIXER &nbsp;·&nbsp; SURVIVOR</span>
-          </div>
-
-          <div class="scroll-moment moment-4 final-moment">
-            <p>FIELD LOG COMPLETE</p>
-            <h2>THE CHASE<br />WAS THE EASY PART.</h2>
-            <a class="primary-action" href="/story.html">OPEN ODIN'S DOSSIER <span>→</span></a>
-          </div>
-
-          <div class="scroll-cue"><span>SCROLL TO ADVANCE</span><i></i></div>
-          <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <section id="run" class="run" aria-label="The Namibia Run, a film you scroll through">
+      <div class="run-stick">
+        <video class="run-film" muted playsinline preload="metadata" poster="/assets/web/chase-poster.webp" aria-label="Odin rides a motorcycle across the Namib desert, chased by two vehicles, and jumps a broken bridge"><source src="/assets/web/chase-scrub.mp4" type="video/mp4" /></video>
+        <div class="run-lines">
+          <p><b>Namib, 2027.</b> <span>The handover was at four. Two cars came instead.</span></p>
+          <p><b>16:12.</b> <span>I checked the time. I had a flight.</span></p>
+          <p><b>16:13.</b> <span>The map showed a bridge. The map is old.</span></p>
         </div>
-      </section>
-    </main>
-  </body>
+        <a class="run-skip" href="#about">Skip the film</a>
+        <i class="run-bar" aria-hidden="true"></i>
+      </div>
+    </section>
+
+    <section id="about" class="about wrap">
+      <div>
+        <h2>He does not do mornings, or speeches.</h2>
+        <p class="voice">I studied old things because they keep still. Then I started being paid to go and get them, and it turns out they don’t.</p>
+        <p>Odin is ÆTY ONE’s recurring face: the same man in every campaign, city and drop. Observant, economical, dry. He wears one coat until it has opinions.</p>
+        <p>Something is wrong with his timing. Watches stop near him. He has not connected this to himself yet.</p>
+      </div>
+      <figure><img src="/assets/web/reflection.webp" width="1600" height="901" loading="lazy" alt="Odin touching the glass of an archive cabinet; his reflection looks back a moment late" /><figcaption>Archive corridor. The reflection arrived late.</figcaption></figure>
+    </section>
+
+    <section id="notes" class="notes wrap" aria-labelledby="notes-h">
+      <header><h2 id="notes-h">Field notes</h2><p>Posts from inside the story. Open one to read it.</p></header>
+      <ul class="sheet">
+        <li><button type="button" data-note="Rain stopped at Piraeus. The case did not get lighter."><img src="/assets/web/n-port.webp" width="750" height="941" loading="lazy" alt="Odin walking across a wet dock at dusk with a metal case" /><span>Piraeus, 02:17</span></button></li>
+        <li><button type="button" data-note="For the record, I moved first. The glass is catching up."><img src="/assets/web/n-face.webp" width="750" height="941" loading="lazy" alt="Close view of Odin glancing sideways beside a glass cabinet" /><span>Archive, time unknown</span></button></li>
+        <li><button type="button" data-note="Two cars. One of me. I liked my odds less than they did."><img src="/assets/web/n-chase.webp" width="576" height="720" loading="lazy" alt="Odin on a motorcycle ahead of two dark vehicles in the desert" /><span>Namib, 16:09</span></button></li>
+        <li><button type="button" data-note="Checking the time is not nerves. The watch had stopped. Again."><img src="/assets/web/n-ride.webp" width="576" height="720" loading="lazy" alt="Odin on the motorcycle, looking down at his wrist watch" /><span>Namib, 16:12</span></button></li>
+        <li><button type="button" data-note="The bridge was more of a suggestion."><img src="/assets/web/n-jump.webp" width="576" height="720" loading="lazy" alt="Odin’s motorcycle in mid air over a broken bridge" /><span>Namib, 16:13</span></button></li>
+        <li><button type="button" data-note="Camera, pendant, case. If you see me without one of them, something has gone wrong."><img src="/assets/web/n-kit.webp" width="628" height="785" loading="lazy" alt="Detail of Odin’s camera, coat, cargo trousers and metal case" /><span>Carried</span></button></li>
+        <li><button type="button" data-note="Flight in an hour. Still wearing the desert."><img src="/assets/web/n-walk.webp" width="900" height="1124" loading="lazy" alt="Odin walking through a terminal at sunrise" /><span>Transit</span></button></li>
+        <li class="sheet-end"><p class="voice">“I don’t take many pictures of myself. Other people keep doing it, some of them a few centuries early.”</p></li>
+      </ul>
+      <dialog class="note" aria-labelledby="note-text"><img alt="" /><div><p id="note-text" class="voice"></p><p class="ai">Odin · AI character · ÆTY ONE</p><form method="dialog"><button class="btn">Close</button></form></div></dialog>
+
+      <h3>Reels</h3>
+      <ul class="reels">
+        <li><video controls playsinline preload="none" poster="/assets/reels/01-company.webp" aria-label="Reel: I had company"><source src="/assets/reels/01-company.mp4" type="video/mp4" /></video><a href="/assets/reels/01-company.mp4" download>Download reel 1</a></li>
+        <li><video controls playsinline preload="none" poster="/assets/reels/02-watch.webp" aria-label="Reel: Still on time"><source src="/assets/reels/02-watch.mp4" type="video/mp4" /></video><a href="/assets/reels/02-watch.mp4" download>Download reel 2</a></li>
+        <li><video controls playsinline preload="none" poster="/assets/reels/03-jump.webp" aria-label="Reel: The bridge was optional"><source src="/assets/reels/03-jump.mp4" type="video/mp4" /></video><a href="/assets/reels/03-jump.mp4" download>Download reel 3</a></li>
+      </ul>
+    </section>
+
+    <section id="kit" class="kit wrap" aria-labelledby="kit-h">
+      <figure class="kit-fig">
+        <img src="/assets/web/terminal.webp" width="1122" height="1402" loading="lazy" alt="Full length view of Odin’s outfit" />
+        <i style="--x:20%;--y:51%" aria-hidden="true">1</i><i style="--x:54%;--y:36%" aria-hidden="true">2</i><i style="--x:52%;--y:58%" aria-hidden="true">3</i><i style="--x:50%;--y:90%" aria-hidden="true">4</i><i style="--x:52%;--y:24.5%" aria-hidden="true">5</i><i style="--x:38%;--y:35%" aria-hidden="true">6</i>
+      </figure>
+      <div>
+        <h2 id="kit-h">What he’s wearing</h2>
+        <ol class="kit-l">
+          <li><b>Long field coat</b><span>Weathered black, hooded. The one with opinions.</span></li>
+          <li><b>Washed tee</b><span>Bone. Loose neck, one small hole, no plans to replace it.</span></li>
+          <li><b>Utility cargo trousers</b><span>Charcoal. More pockets than he admits to filling.</span></li>
+          <li><b>Field boots</b><span>Broken in somewhere sandy.</span></li>
+          <li><b>Pendant and cords</b><span>He says it is a key. He has not found the lock.</span></li>
+          <li><b>Compact camera</b><span>For evidence, and occasionally dogs.</span></li>
+        </ol>
+        <p class="fine">This is campaign styling from AI-made imagery. None of these pieces is a product you can buy yet.</p>
+      </div>
+    </section>
+
+    <section id="drop" class="drop">
+      <div class="wrap">
+        <h2>Drop 001</h2>
+        <p class="voice">“They asked me to model it. I said I would wear it to work, which is worse for the clothes.”</p>
+        <p>ÆTY ONE’s first drop is planned as a pre-order: it gets made once enough people ask for it. Pre-orders are <b>not open</b>, and pieces, prices and dates have not been announced.</p>
+        <p class="acts"><a class="btn solid dark" href="https://aety-one-two.vercel.app">Visit ÆTY ONE</a></p>
+      </div>
+    </section>
+
+    <section class="ask wrap" aria-labelledby="ask-h">
+      <h2 id="ask-h">Ask him something</h2>
+      <p class="fine">These are written answers, not a live chatbot. Nothing you press is sent anywhere.</p>
+      <div class="qs">
+        <button type="button" data-a="No. I’m an AI character made for ÆTY ONE. The desert is not real either, though the sand got everywhere.">Are you real?</button>
+        <button type="button" data-a="The coat. I have tried others. They were very nice and they were not the coat.">What do you wear most?</button>
+        <button type="button" data-a="Something a client would rather I did not describe. It is warm. It should not be.">What is in the case?</button>
+        <button type="button" data-a="Layers you can sit in for nine hours. Dark enough to forgive you. One pocket that closes properly.">Any style advice?</button>
+        <button type="button" data-a="I don’t know yet. I have seen the photographs. I don’t remember standing in any of them.">Why do you look so old in that engraving?</button>
+      </div>
+      <p class="answer voice" role="status" aria-live="polite">Pick a question.</p>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p class="big">ÆTY ONE</p>
+    <p>Odin is a fictional AI character created by ÆTY ONE. His images and films are AI-made. He does not represent any real person, and nothing he says is a claim about a real product.</p>
+    <p><a href="/story.html">His dossier</a> <a href="https://github.com/tejaswi-raghav/aety-odin">How he is kept consistent</a></p>
+  </footer>
+</body>
 </html>

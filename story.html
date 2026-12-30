@@ -3,26 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#07090b" />
+    <meta name="theme-color" content="#191b19" />
     <meta name="description" content="The story of Odin, ÆTY ONE's global artifact hunter and the man between timelines." />
     <title>The Odin Dossier — ÆTY ONE</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307090b'/%3E%3Cpath d='M16 48 31 14l17 34h-7l-4-9H25l-3 9zm12-16h6l-3-8z' fill='%2375baff'/%3E%3C/svg%3E" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23191b19'/%3E%3Cpath d='M16 48 31 14l17 34h-7l-4-9H25l-3 9zm12-16h6l-3-8z' fill='%23e8e4db'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
-  <body class="story-page">
-    <header class="site-header">
-      <a class="wordmark" href="/">ÆTY ONE®</a>
-      <span>ODIN / DOSSIER 001</span>
-      <a href="/">RETURN TO THE CHASE ↗</a>
+  <body class="dossier-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="bar">
+      <a class="mark" href="/">ÆTY ONE</a>
+      <nav aria-label="Main"><a href="/">Odin</a><a href="/#notes">Notes</a><a href="/#drop">Drop 001</a><a href="/story.html" aria-current="page">Dossier</a></nav>
     </header>
 
-    <main>
+    <main id="main">
       <section class="story-hero">
-        <video autoplay muted loop playsinline controls poster="/assets/meet-odin-port.png" aria-label="Meet Odin origin film">
+        <video controls playsinline preload="none" poster="/assets/web/port.webp" aria-label="Meet Odin origin film">
           <source src="/assets/meet-odin-film-v2.mp4" type="video/mp4" />
         </video>
-        <div class="cinema-shade"></div>
-        <div class="story-hero-copy">
+                <div class="story-hero-copy">
           <p>ATHENS / 2027 CE</p>
           <h1>THE MAN<br />BETWEEN.</h1>
           <span>GLOBAL EXPLORER. ARTIFACT HUNTER.<br />HUMAN, AS FAR AS HE KNOWS.</span>
@@ -57,13 +56,13 @@
       </section>
 
       <figure class="wide-archive">
-        <img src="/assets/meet-odin-port.png" alt="Odin crossing a rain-darkened international cargo port with an archival case" />
+        <img loading="lazy" src="/assets/web/port.webp" alt="Odin crossing a rain-darkened international cargo port with an archival case" />
         <figcaption><span>TRANSIT RECORD / PIRAEUS</span><span>ARCHIVAL CASE: UNREGISTERED</span><span>02:17 EET</span></figcaption>
       </figure>
 
       <section class="anomaly">
         <figure>
-          <img src="/assets/meet-odin-reflection.png" alt="Odin facing a reflection that appears fractionally out of sync" />
+          <img loading="lazy" src="/assets/web/reflection.webp" alt="Odin facing a reflection that appears fractionally out of sync" />
           <figcaption>ARCHIVE CORRIDOR / TIME INDEX UNKNOWN</figcaption>
         </figure>
         <div class="anomaly-copy">
@@ -84,7 +83,7 @@
       </section>
 
       <section class="key-visual">
-        <img src="/assets/odin-key-visual.png" alt="Odin walking through an archival terminal in a weathered technical outfit" />
+        <img loading="lazy" src="/assets/web/terminal.webp" alt="Odin walking through an archival terminal in a weathered technical outfit" />
         <div class="key-visual-copy">
           <p class="kicker">CHARACTER 001 / ODIN</p>
           <h2>TIME TRAVELS.<br />GOOD OUTFITS STAY.</h2>
@@ -93,8 +92,8 @@
       </section>
 
       <section class="rival-tease">
-        <img src="/assets/cyrus-tease-v1.png" alt="An obscured figure in a dark suit" />
-        <div class="rival-veil"></div>
+        <img loading="lazy" src="/assets/web/rival.webp" alt="An obscured figure in a dark suit" />
+        
         <div class="rival-copy">
           <p>ENCRYPTED PERSONNEL FILE</p>
           <h2>THE CLIENT<br />HAS HIS OWN PLAN.</h2>
@@ -105,13 +104,13 @@
       <section class="disclosure section-pad">
         <span>CREATIVE DISCLOSURE</span>
         <p>Odin and the ÆTY ONE storyworld are fictional. Odin is an AI-created character whose identity is designed to remain consistent across every appearance.</p>
-        <a href="/">REPLAY FIELD LOG 001 ↑</a>
+        <a href="/">Back to Odin’s page</a>
       </section>
     </main>
 
-    <footer class="section-pad">
-      <h2>ÆTY ONE®</h2>
-      <div><span>BEYOND TIME. FOR EVERY ONE.</span><span>ODIN / CHARACTER 001</span><span>© 2026 ÆTY ONE</span></div>
+    <footer class="foot wrap">
+      <p class="big">ÆTY ONE</p>
+      <p>Odin is a fictional AI character created by ÆTY ONE. His images and films are AI-made.</p>
     </footer>
   </body>
 </html>
